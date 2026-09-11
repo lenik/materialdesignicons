@@ -1,0 +1,20 @@
+Source: icons-materialdesignicons
+Section: graphics
+Priority: optional
+Maintainer: Lenik <icons-materialdesignicons@bodz.net>
+Build-Depends: debhelper-compat (= 13), meson, ninja-build, python3, iconlibutils
+Standards-Version: 4.6.2
+Homepage: https://pictogrammers.com/library/mdi/
+Vcs-Browser: https://github.com/lenik/pkg-icons-materialdesignicons
+Vcs-Git: https://github.com/lenik/pkg-icons-materialdesignicons.git
+Rules-Requires-Root: no
+
+Package: icons-materialdesignicons
+Architecture: all
+Depends: ${misc:Depends},
+         iconlibutils
+Description: Pictogrammers Material Design Icons (MDI)
+ Pictogrammers Material Design Icons (MDI)
+ .
+ Provides icon assets under /usr/share/icons-materialdesignicons, a preview index, and a
+ launcher `icons-materialdesignicons` (`iconlibutils -l materialdesignicons`).
