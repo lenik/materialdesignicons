@@ -8,4 +8,5 @@ homepage=https://pictogrammers.com/library/mdi/
 description=Pictogrammers Material Design Icons (MDI)
 package=icons-materialdesignicons
 icons_root=orig/svg
-faiss_index=/usr/share/icons-materialdesignicons
+faiss_index=faiss.1,faiss.2,faiss.3
+faiss_shard_size=10M
