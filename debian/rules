@@ -1,17 +1,4 @@
 #!/usr/bin/make -f
-
+export DH_VERBOSE = 1
 %:
-	dh $@
-
-override_dh_auto_install:
-	$(MAKE) DESTDIR=$(CURDIR)/debian/icons-materialdesignicons install
-
-execute_after_dh_auto_build:
-	iconlib index -o data/preview --name materialdesignicons --title materialdesignicons \
-	  --icons-url-prefix .. --icons-root=orig/svg
-
-execute_after_dh_auto_install:
-	if [ -d data/preview ]; then \
-	  install -d debian/icons-materialdesignicons/usr/share/icons-materialdesignicons/preview; \
-	  cp -a data/preview/. debian/icons-materialdesignicons/usr/share/icons-materialdesignicons/preview/; \
-	fi
+	dh $@ --buildsystem=meson

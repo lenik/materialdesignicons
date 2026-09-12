@@ -1,4 +1,4 @@
-# Installed by icons-materialdesignicons — discovered as /usr/share/iconlibutils/library/materialdesignicons/
+# Installed by icons-materialdesignicons as /usr/share/iconlibutils/library/materialdesignicons
 name=materialdesignicons
 type=auto
 path=/usr/share/icons-materialdesignicons
@@ -7,3 +7,5 @@ license=Apache-2.0
 homepage=https://pictogrammers.com/library/mdi/
 description=Pictogrammers Material Design Icons (MDI)
 package=icons-materialdesignicons
+icons_root=orig/svg
+faiss_index=/usr/share/icons-materialdesignicons

@@ -1,6 +1,7 @@
-materialdesignicons (1.0.0) unstable; urgency=medium
+icons-materialdesignicons (1.0.0) unstable; urgency=medium
 
-  * Initial release.
+  * Packaging as icons-materialdesignicons with iconlibutils launcher.
+  * Install prebuilt index/ web preview and FAISS faiss.* beside icons.
+  * library.iconlib: icons_root + faiss_index for natural-language search.
 
- -- Lenik (谢继雷) <lenik@bodz.net>  Mon, 01 Jan 2026 00:00:00 +0000
-
+ -- Lenik (谢继雷) <lenik@bodz.net>  Sat, 12 Sep 2026 08:14:19 +0800
